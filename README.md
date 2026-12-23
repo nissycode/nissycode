@@ -23,7 +23,7 @@ Seeking a 500-hour IT internship · available January 2027
 
 ## Featured project
 
-**[LAGDA](https://github.com/nissycode/portfolio)** - Automated Vehicle Entry Logging System (capstone, team of 3).
+**LAGDA** - Automated Vehicle Entry Logging System (capstone, team of 3). See it in my [portfolio](https://github.com/nissycode/portfolio).
 A solar-powered IoT QR code-based vehicle entry logging system for Batangas State University: Raspberry Pi 4 kiosk, GM67 scanner, YOLOv8n detection, SQLite offline sync, and a Laravel web platform.
 My work: hardware integration, Raspberry Pi configuration, solar power assembly, Python/SQLite/Linux, YOLOv8n (NCNN) implementation support, system testing, UAT preparation and documentation.
 
