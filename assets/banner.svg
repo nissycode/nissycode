@@ -18,40 +18,6 @@
   <rect width="1280" height="320" fill="url(#dots)"/>
   <rect width="1280" height="320" fill="url(#glow)"/>
 
-  <!-- network graph with labelled nodes -->
-  <g stroke="#e6bb76" stroke-width="1.1" fill="none" opacity="0.4">
-    <path d="M940 62 C 1020 40, 1100 45, 1174 72"/>
-    <path d="M940 62 C 920 90, 925 115, 930 140"/>
-    <path d="M930 140 C 925 175, 925 200, 930 224"/>
-    <path d="M1174 72 C 1185 100, 1195 125, 1208 150"/>
-    <path d="M1208 150 C 1205 180, 1200 210, 1196 238"/>
-    <path d="M1100 262 C 1140 258, 1170 250, 1196 238"/>
-    <path d="M930 224 C 990 240, 1050 255, 1100 262"/>
-  </g>
-
-  <g font-family="Geist Mono, Consolas, Courier New, monospace" font-size="12" fill="#e6bb76" opacity="0.9">
-    <circle cx="940" cy="62" r="3.5" fill="#e6bb76"/>
-    <text x="930" y="50" text-anchor="end">IoT</text>
-
-    <circle cx="1174" cy="72" r="3.5" fill="#e6bb76"/>
-    <text x="1184" y="68">SQL</text>
-
-    <circle cx="930" cy="140" r="3" fill="#e6bb76"/>
-    <text x="920" y="144" text-anchor="end">Py</text>
-
-    <circle cx="1208" cy="150" r="3.5" fill="#e6bb76"/>
-    <text x="1218" y="154">PHP</text>
-
-    <circle cx="930" cy="224" r="3" fill="#e6bb76"/>
-    <text x="920" y="228" text-anchor="end">Web</text>
-
-    <circle cx="1100" cy="262" r="4" fill="#e6bb76"/>
-    <text x="1110" y="270">Pi</text>
-
-    <circle cx="1196" cy="238" r="3" fill="#e6bb76"/>
-    <text x="1206" y="246">Linux</text>
-  </g>
-
   <!-- eyebrow -->
   <text x="80" y="92" font-family="Geist Mono, Consolas, Courier New, monospace" font-size="13" letter-spacing="4" fill="#e6bb76" opacity="0.9">HELLO, I&#8217;M</text>
 
