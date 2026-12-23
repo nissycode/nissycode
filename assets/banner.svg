@@ -19,26 +19,41 @@
   <rect width="1280" height="320" fill="url(#glow)"/>
 
   <!-- network graph with labelled nodes -->
-  <g stroke="#e6bb76" stroke-width="1.1" fill="none" opacity="0.45">
-    <path d="M1078 150 C 1030 120, 1000 100, 962 82"/>
-    <path d="M1078 150 C 1120 120, 1150 105, 1188 92"/>
-    <path d="M1078 150 C 1110 180, 1120 210, 1122 244"/>
-    <path d="M1078 150 C 1030 175, 1000 188, 972 202"/>
-    <path d="M1078 150 C 1130 165, 1180 172, 1220 182"/>
+  <g stroke="#e6bb76" stroke-width="1.1" fill="none" opacity="0.4">
+    <path d="M1068 150 C 1020 110, 980 85, 940 62"/>
+    <path d="M1068 150 C 1110 110, 1140 90, 1174 72"/>
+    <path d="M1068 150 C 1005 145, 965 142, 930 140"/>
+    <path d="M1068 150 C 1120 150, 1165 150, 1208 150"/>
+    <path d="M1068 150 C 1010 180, 965 205, 930 224"/>
+    <path d="M1068 150 C 1085 190, 1095 225, 1100 262"/>
+    <path d="M1068 150 C 1120 180, 1160 212, 1196 238"/>
+    <path d="M1100 262 C 1140 258, 1170 250, 1196 238" opacity="0.6"/>
   </g>
 
-  <g font-family="Geist Mono, Consolas, Courier New, monospace" font-size="12" fill="#e6bb76" opacity="0.85">
-    <circle cx="1078" cy="150" r="6" fill="#e6bb76"/>
-    <circle cx="962" cy="82" r="3.5" fill="#e6bb76"/>
-    <text x="950" y="70">IoT</text>
-    <circle cx="1188" cy="92" r="3.5" fill="#e6bb76"/>
-    <text x="1198" y="88">SQL</text>
-    <circle cx="1122" cy="244" r="4" fill="#e6bb76"/>
-    <text x="1132" y="252">Pi</text>
-    <circle cx="972" cy="202" r="3" fill="#e6bb76"/>
-    <text x="940" y="206">Web</text>
-    <circle cx="1220" cy="182" r="3" fill="#e6bb76"/>
-    <text x="1230" y="186">ML</text>
+  <g font-family="Geist Mono, Consolas, Courier New, monospace" font-size="12" fill="#e6bb76" opacity="0.9">
+    <circle cx="1068" cy="150" r="14" fill="none" stroke="#e6bb76" stroke-opacity="0.25"/>
+    <circle cx="1068" cy="150" r="6" fill="#e6bb76"/>
+
+    <circle cx="940" cy="62" r="3.5" fill="#e6bb76"/>
+    <text x="930" y="50" text-anchor="end">IoT</text>
+
+    <circle cx="1174" cy="72" r="3.5" fill="#e6bb76"/>
+    <text x="1184" y="68">SQL</text>
+
+    <circle cx="930" cy="140" r="3" fill="#e6bb76"/>
+    <text x="920" y="144" text-anchor="end">Py</text>
+
+    <circle cx="1208" cy="150" r="3.5" fill="#e6bb76"/>
+    <text x="1218" y="154">PHP</text>
+
+    <circle cx="930" cy="224" r="3" fill="#e6bb76"/>
+    <text x="920" y="228" text-anchor="end">Web</text>
+
+    <circle cx="1100" cy="262" r="4" fill="#e6bb76"/>
+    <text x="1110" y="270">Pi</text>
+
+    <circle cx="1196" cy="238" r="3" fill="#e6bb76"/>
+    <text x="1206" y="246">Linux</text>
   </g>
 
   <!-- eyebrow -->
