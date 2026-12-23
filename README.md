@@ -40,16 +40,6 @@ Networking and IoT enthusiast from Batangas, Philippines. I like building things
   <img src="https://streak-stats.demolab.com?user=nissycode&hide_border=true&background=00000000&ring=8f5f14&fire=8f5f14&currStreakLabel=8f5f14&sideLabels=5c5c5c&dates=5c5c5c" alt="Contribution streak" />
 </p>
 
-## Featured work
-
-<p align="center">
-  <a href="https://github.com/nissycode/portfolio"><img src="https://raw.githubusercontent.com/nissycode/portfolio/main/docs/preview.png" width="560" alt="Portfolio preview" /></a>
-</p>
-
-<p align="center">
-  <sub>My portfolio &mdash; LAGDA case study, projects and certifications &rarr; <a href="https://github.com/nissycode/portfolio">nissycode/portfolio</a></sub>
-</p>
-
 ---
 
 <p align="center">

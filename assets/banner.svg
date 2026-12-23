@@ -1,45 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Jannice E. Datingaling - BSIT Network Technology student">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Jannice E. Datingaling - BSIT Network Technology student">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0e1729"/>
-      <stop offset="1" stop-color="#1b2a4a"/>
+      <stop offset="0" stop-color="#0d1526"/>
+      <stop offset="0.55" stop-color="#16223c"/>
+      <stop offset="1" stop-color="#1f3054"/>
     </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#e6bb76" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#e6bb76" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.4" fill="#e6bb76" opacity="0.14"/>
+      <circle cx="1.5" cy="1.5" r="1.4" fill="#e6bb76" opacity="0.12"/>
     </pattern>
   </defs>
 
-  <rect width="1280" height="300" fill="url(#bg)"/>
-  <rect width="1280" height="300" fill="url(#dots)"/>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#dots)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
 
-  <!-- network constellation -->
-  <g stroke="#e6bb76" stroke-width="1.2" fill="none" opacity="0.55">
-    <path d="M965 70 L1060 125 L1015 215"/>
-    <path d="M1060 125 L1165 95"/>
-    <path d="M1015 215 L1125 250"/>
-    <path d="M1060 125 L1105 55"/>
-  </g>
-  <g fill="#e6bb76">
-    <circle cx="965" cy="70" r="4"/>
-    <circle cx="1060" cy="125" r="5.5"/>
-    <circle cx="1015" cy="215" r="4"/>
-    <circle cx="1165" cy="95" r="3"/>
-    <circle cx="1125" cy="250" r="3"/>
-    <circle cx="1105" cy="55" r="3"/>
+  <!-- network graph with labelled nodes -->
+  <g stroke="#e6bb76" stroke-width="1.1" fill="none" opacity="0.45">
+    <path d="M1078 150 C 1030 120, 1000 100, 962 82"/>
+    <path d="M1078 150 C 1120 120, 1150 105, 1188 92"/>
+    <path d="M1078 150 C 1110 180, 1120 210, 1122 244"/>
+    <path d="M1078 150 C 1030 175, 1000 188, 972 202"/>
+    <path d="M1078 150 C 1130 165, 1180 172, 1220 182"/>
   </g>
 
-  <!-- name and titles -->
-  <text x="80" y="140" font-family="Geist, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="62" font-weight="700" fill="#f5f4ef" letter-spacing="-1.5">Jannice E. Datingaling</text>
-  <text x="82" y="184" font-family="Geist Mono, Consolas, Courier New, monospace" font-size="19" fill="#e6bb76" letter-spacing="5">BSIT NETWORK TECHNOLOGY</text>
-  <text x="82" y="214" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#c9cdd6">Batangas State University &#183; JPLPC-Malvar Campus &#183; Tanauan City, Batangas</text>
+  <g font-family="Geist Mono, Consolas, Courier New, monospace" font-size="12" fill="#e6bb76" opacity="0.85">
+    <circle cx="1078" cy="150" r="6" fill="#e6bb76"/>
+    <circle cx="962" cy="82" r="3.5" fill="#e6bb76"/>
+    <text x="950" y="70">IoT</text>
+    <circle cx="1188" cy="92" r="3.5" fill="#e6bb76"/>
+    <text x="1198" y="88">SQL</text>
+    <circle cx="1122" cy="244" r="4" fill="#e6bb76"/>
+    <text x="1132" y="252">Pi</text>
+    <circle cx="972" cy="202" r="3" fill="#e6bb76"/>
+    <text x="940" y="206">Web</text>
+    <circle cx="1220" cy="182" r="3" fill="#e6bb76"/>
+    <text x="1230" y="186">ML</text>
+  </g>
 
-  <!-- internship pill -->
+  <!-- eyebrow -->
+  <text x="80" y="92" font-family="Geist Mono, Consolas, Courier New, monospace" font-size="13" letter-spacing="4" fill="#e6bb76" opacity="0.9">HELLO, I&#8217;M</text>
+
+  <!-- name -->
+  <text x="80" y="152" font-family="Geist, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="62" font-weight="700" fill="#f5f4ef" letter-spacing="-1.5">Jannice E. Datingaling</text>
+
+  <!-- rule + discipline -->
+  <rect x="80" y="172" width="52" height="3" rx="1.5" fill="#e6bb76"/>
+  <text x="146" y="182" font-family="Geist Mono, Consolas, Courier New, monospace" font-size="17" letter-spacing="5" fill="#e6bb76">BSIT NETWORK TECHNOLOGY</text>
+
+  <!-- school -->
+  <text x="80" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#c9cdd6">Batangas State University &#183; JPLPC-Malvar Campus &#183; Tanauan City, Batangas</text>
+
+  <!-- pills -->
   <g>
-    <rect x="82" y="238" rx="14" ry="14" width="248" height="28" fill="none" stroke="#e6bb76" stroke-opacity="0.7"/>
-    <circle cx="100" cy="252" r="3.5" fill="#e6bb76"/>
-    <text x="112" y="256.5" font-family="Geist Mono, Consolas, monospace" font-size="12" fill="#e6bb76" letter-spacing="2">OPEN TO INTERNSHIP &#183; JAN 2027</text>
+    <rect x="80" y="236" width="176" height="28" rx="14" fill="#e6bb76"/>
+    <text x="94" y="254.5" font-family="Geist Mono, Consolas, Courier New, monospace" font-size="12" letter-spacing="1.5" fill="#16223c">OPEN TO INTERNSHIP</text>
+  </g>
+  <g>
+    <rect x="266.5" y="236.5" width="168" height="27" rx="13.5" fill="none" stroke="#e6bb76" stroke-opacity="0.6"/>
+    <text x="280" y="254.5" font-family="Geist Mono, Consolas, Courier New, monospace" font-size="12" letter-spacing="1.5" fill="#e6bb76">JAN 2027 &#183; 500 HRS</text>
   </g>
 
   <!-- brass edge -->
-  <rect x="0" y="297" width="1280" height="3" fill="#e6bb76" opacity="0.85"/>
+  <rect x="0" y="317" width="1280" height="3" fill="#e6bb76" opacity="0.85"/>
 </svg>
