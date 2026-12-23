@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=3" width="100%" alt="Jannice E. Datingaling - BSIT Network Technology" />
+  <img src="assets/banner-hero.svg" width="100%" alt="Jannice E. Datingaling - BSIT Network Technology" />
 </p>
 
 <p align="center">
