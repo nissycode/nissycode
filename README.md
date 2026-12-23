@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jannice-datingaling-018ab8349/"><img src="https://img.shields.io/badge/LinkedIn-connect-1b2a4a?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jannicedatingaling.main@gmail.com"><img src="https://img.shields.io/badge/Email-jannicedatingaling.main@gmail.com-8f5f14?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/nissycode/portfolio"><img src="https://img.shields.io/badge/Portfolio-view-1b2a4a?style=flat-square&logo=github&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://jannice-datingaling-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-live-1b2a4a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
